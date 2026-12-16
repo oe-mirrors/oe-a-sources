@@ -1,0 +1,9 @@
+file	sha256	license (per recipe)	used by OE-Alliance
+enigma2-plugin-extensions-witaispeechtotext/enigma2-plugin-witaispeechtotext-20170327.r0.tar.gz	cfb889fc95a3223783d9448abeaa37b5d17144d19c6278c8d9f24851f51dddb9	GPL-2.0	4.4
+libvupl-example-cube/libvupl-example-cube-0.2.1.r1.tar.gz	eeda739794d85a79e0beaafd836136367ff50d85a7adf8bba5b40874c3377c9f	MIT	4.4, 5.0
+linux-vuplus/stblinux-3.13.5.tar.bz2	ef7fb307582ff243aacff8a13025fe028634aaf650ada309991ae03622962f61	GPL-2.0	4.4, 5.0
+linux-vuplus/stblinux-3.14-1.12.tar.bz2	8284670c28a4dad9e94752b38d37a4368f27ce15e671653a3e2ac83915f37db1	GPL-2.0	4.4, 5.0
+linux-vuplus/stblinux-3.3.6-2.0.tar.bz2	f8a482de06251761d792ff7ea7fcb73eca4139e5cb80c3b38e39d1c4ef3a35c9	GPL-2.0	4.4
+linux-vuplus/stblinux-3.9.6.tar.bz2	47799db9e2658906e532981ec8111a915426b8453762561029733f2406c3e297	GPL-2.0	4.4
+linux-vuplus/stblinux-4.1-1.17.tar.bz2	18ecc79522f6b975c96cca7975eb31db93d2e8cfea6755451bba0a1a28feb0bd	GPL-2.0	4.4
+usbmodeswitch/usb-modeswitch-1.2.4.tar.bz2	d772b7438bb2efb524ab4c612198e4f4d4505e25b809d1d1ed4232a37ed78972	GPL-2.0-or-later	4.4, 5.0
